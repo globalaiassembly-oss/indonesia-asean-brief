@@ -1,27 +1,64 @@
 {
   "date": "2026-12-15",
-  "headline": "Jakarta banks $3.4bn in US deals as EU tariff clock runs down",
-  "paragraphs": [
-    "Indonesia and the United States signed seven memoranda of understanding worth a combined $3.4 billion at the Indonesia–US CEO Forum on the sidelines of the G20 summit in Miami, witnessed by President Prabowo Subianto. The largest is a $2 billion partnership between the Danantara Development Management Fund and Latitude Energy covering gasification technology and lower-emission power generation, alongside an $800 million Pertamina–Baker Hughes agreement on energy technology, equipment supply and oil and gas services, and a $100 million Danantara–Palo Alto Networks deal on cybersecurity. Bilateral trade rose 12.9 percent year-on-year to $41 billion as of October, leaving Indonesia with a surplus of nearly $16 billion.",
-    "The sharper deadline is in Brussels. Indonesia and the EU signed the Comprehensive Economic Partnership Agreement and an Investment Protection Agreement on 21 November; the European Parliament's trade committee backed both on 1 December by 36 votes to 3, sending them to a plenary vote on 17 December. The agreement liberalises 98.35 percent of EU tariff lines, 90.42 percent of them duty-free on entry into force. Indonesia's GSP preferences expire on 31 December, so any ratification gap pushes exporters onto higher most-favoured-nation duties from 1 January.",
-    "At the summit itself, Prabowo pressed G20 members to adopt debt-swap mechanisms as “the way forward” for development financing, citing swaps Indonesia has already secured. Its external debt stood at $458.9 billion in the third quarter."
-  ],
-  "sources": [
+  "items": [
     {
-      "title": "Reuters — Indonesia and US sign seven MoUs worth $3.4bn",
-      "url": "https://apac.entrepreneur.com/business-news/indonesia-and-us-sign-seven-mous-worth-3-4-bn"
+      "tag": "Indonesia",
+      "headline": "Jakarta signs $3.4bn of US deals at the G20",
+      "text": "Seven memoranda were signed at the Indonesia–US CEO Forum in Miami, led by a $2 billion Danantara–Latitude Energy tie-up on gasification and lower-emission power, and $800 million between Pertamina and Baker Hughes. Bilateral trade is up 12.9 percent to $41 billion as of October.",
+      "sources": [
+        {
+          "title": "Reuters",
+          "url": "https://apac.entrepreneur.com/business-news/indonesia-and-us-sign-seven-mous-worth-3-4-bn"
+        }
+      ]
     },
     {
-      "title": "MLex — Indonesian lawmakers back EU trade pact ratification",
-      "url": "https://www.mlex.com/mlex/trade/articles/2565218"
+      "tag": "Indonesia",
+      "headline": "EU trade deal races a 31 December tariff cliff",
+      "text": "Indonesia will ratify the EU partnership agreement by presidential regulation. It liberalises 98.35 percent of EU tariff lines, 90.42 percent of them duty-free on entry into force, and the rush is to keep preferential access as Indonesia's GSP benefits expire. The European Parliament votes on 17 December.",
+      "sources": [
+        {
+          "title": "MLex",
+          "url": "https://www.mlex.com/mlex/trade/articles/2565218"
+        },
+        {
+          "title": "The European Post",
+          "url": "https://theeuropeanpost.eu/external-relations/indonesia-cepa-clears-parliaments-inta-panel-before-a-december-vote/"
+        }
+      ]
     },
     {
-      "title": "The European Post — Indonesia CEPA clears INTA before December vote",
-      "url": "https://theeuropeanpost.eu/external-relations/indonesia-cepa-clears-parliaments-inta-panel-before-a-december-vote/"
+      "tag": "Indonesia",
+      "headline": "CPTPP opens accession talks with Jakarta",
+      "text": "The CPTPP Commission accepted Indonesia into its accession process on 27 November in Hanoi and created a working group chaired by Australia. Coordinating Minister Airlangga Hartarto says the government is targeting completion within two years. The Philippines and the UAE entered the same stage.",
+      "sources": [
+        {
+          "title": "Tempo",
+          "url": "https://en.tempo.co/read/2124561/indonesia-accepted-into-cptpp-accession-process-says-airlangga"
+        }
+      ]
     },
     {
-      "title": "Jakarta Globe — Indonesia tells G20 debt swap is the way forward",
-      "url": "https://jakartaglobe.id/business/indonesia-tells-trumps-g20-summit-debt-swap-is-the-way-forward"
+      "tag": "ASEAN",
+      "headline": "ADB lifts Southeast Asia's outlook to 5 percent",
+      "text": "The December Asian Development Outlook raised developing Southeast Asia's growth forecast to 5.0 percent for both 2026 and 2027, on stronger-than-expected outturns in Indonesia, Malaysia, Thailand and Viet Nam. A cooling AI investment cycle is the main risk, worth about one percentage point in 2027.",
+      "sources": [
+        {
+          "title": "Asian Development Bank",
+          "url": "https://www.adb.org/outlook/editions/december-2026"
+        }
+      ]
+    },
+    {
+      "tag": "ASEAN",
+      "headline": "Vietnam breaks ground on $480m data centre",
+      "text": "Singapore's Sembcorp and Vietnam's BB Holding started construction on 3 December on a hyperscale campus in Ho Chi Minh City's high-tech park, the first foreign-backed project of its kind in the country. Malaysia still leads the region with about $92 billion of data-centre investment since 2021.",
+      "sources": [
+        {
+          "title": "Fortune",
+          "url": "https://fortune.com/2026/12/04/vietnam-data-center-ai-ho-chi-minh-city/"
+        }
+      ]
     }
   ]
 }
