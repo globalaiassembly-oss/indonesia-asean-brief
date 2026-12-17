@@ -1,62 +1,66 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "items": [
     {
       "tag": "Indonesia",
-      "headline": "Jakarta signs $3.4bn of US deals at the G20",
-      "text": "Seven memoranda were signed at the Indonesia–US CEO Forum in Miami, led by a $2 billion Danantara–Latitude Energy tie-up on gasification and lower-emission power, and $800 million between Pertamina and Baker Hughes. Bilateral trade is up 12.9 percent to $41 billion as of October.",
+      "headline": "Bank Indonesia raises BI-Rate to 6.25%",
+      "text": "The Board of Governors raised the BI-Rate by 25 basis points to 6.25 percent at its 15-16 December meeting, lifting the deposit facility to 5.50 percent and the lending facility to 7.00 percent. The rupiah stood at Rp18,415 per dollar on 15 December. November inflation was 3.01 percent.",
       "sources": [
         {
-          "title": "Reuters",
-          "url": "https://apac.entrepreneur.com/business-news/indonesia-and-us-sign-seven-mous-worth-3-4-bn"
+          "title": "Bank Indonesia",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
         }
       ]
     },
     {
       "tag": "Indonesia",
-      "headline": "EU trade deal races a 31 December tariff cliff",
-      "text": "Indonesia will ratify the EU partnership agreement by presidential regulation. It liberalises 98.35 percent of EU tariff lines, 90.42 percent of them duty-free on entry into force, and the rush is to keep preferential access as Indonesia's GSP benefits expire. The European Parliament votes on 17 December.",
+      "headline": "Jakarta and Washington amend reciprocal trade pact",
+      "text": "Coordinating Minister Airlangga Hartarto signed an amendment to the Agreement on Reciprocal Trade with the United States on 15 December at the G20 summit in Miami. Jakarta sought a cap on further tariffs after the US Trade Representative proposed duties of up to 18 percent on 25 November. Reciprocal tariffs stand at 19 percent.",
       "sources": [
         {
-          "title": "MLex",
-          "url": "https://www.mlex.com/mlex/trade/articles/2565218"
+          "title": "Antara News",
+          "url": "https://en.antaranews.com/news/450251/indonesia-secures-us-market-access-through-trade-agreement-amendment"
+        }
+      ]
+    },
+    {
+      "tag": "Indonesia",
+      "headline": "European Parliament consents to the EU trade deal",
+      "text": "Members voted 471 to 91, with 80 abstentions, on 16 December to approve the comprehensive economic partnership agreement signed on 21 November. A separate investment protection agreement passed 528 to 75. The deal removes duties on more than 98 percent of tariff lines. The Council can now conclude both.",
+      "sources": [
+        {
+          "title": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china"
+        }
+      ]
+    },
+    {
+      "tag": "ASEAN",
+      "headline": "Vietnam and the US close reciprocal trade talks",
+      "text": "To Lam and Donald Trump signed a joint statement in Miami on 14 December concluding negotiations. Trade Representative Jamieson Greer said Vietnamese tariffs on US industrial goods will fall to zero. Lam cited nearly 140 billion dollars of commercial contracts, including close to 100 billion for Boeing aircraft.",
+      "sources": [
+        {
+          "title": "Office of the US Trade Representative",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit"
         },
         {
-          "title": "The European Post",
-          "url": "https://theeuropeanpost.eu/external-relations/indonesia-cepa-clears-parliaments-inta-panel-before-a-december-vote/"
-        }
-      ]
-    },
-    {
-      "tag": "Indonesia",
-      "headline": "CPTPP opens accession talks with Jakarta",
-      "text": "The CPTPP Commission accepted Indonesia into its accession process on 27 November in Hanoi and created a working group chaired by Australia. Coordinating Minister Airlangga Hartarto says the government is targeting completion within two years. The Philippines and the UAE entered the same stage.",
-      "sources": [
-        {
-          "title": "Tempo",
-          "url": "https://en.tempo.co/read/2124561/indonesia-accepted-into-cptpp-accession-process-says-airlangga"
+          "title": "DTiNews",
+          "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-us-sign-joint-statement-concluding-reciprocal-trade-talks-20261215072203786.htm"
         }
       ]
     },
     {
       "tag": "ASEAN",
-      "headline": "ADB lifts Southeast Asia's outlook to 5 percent",
-      "text": "The December Asian Development Outlook raised developing Southeast Asia's growth forecast to 5.0 percent for both 2026 and 2027, on stronger-than-expected outturns in Indonesia, Malaysia, Thailand and Viet Nam. A cooling AI investment cycle is the main risk, worth about one percentage point in 2027.",
+      "headline": "Micron books $9bn of Singapore top-up tax",
+      "text": "Micron's annual report for the year ended 3 September records 9.03 billion dollars of qualified domestic minimum top-up taxes under Singapore's implementation of the OECD Pillar Two rules. Singapore tax incentives cut the provision by 11.22 billion dollars, which the top-up charge largely offset.",
       "sources": [
         {
-          "title": "Asian Development Bank",
-          "url": "https://www.adb.org/outlook/editions/december-2026"
-        }
-      ]
-    },
-    {
-      "tag": "ASEAN",
-      "headline": "Vietnam breaks ground on $480m data centre",
-      "text": "Singapore's Sembcorp and Vietnam's BB Holding started construction on 3 December on a hyperscale campus in Ho Chi Minh City's high-tech park, the first foreign-backed project of its kind in the country. Malaysia still leads the region with about $92 billion of data-centre investment since 2021.",
-      "sources": [
+          "title": "US Securities and Exchange Commission",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm"
+        },
         {
-          "title": "Fortune",
-          "url": "https://fortune.com/2026/12/04/vietnam-data-center-ai-ho-chi-minh-city/"
+          "title": "VnExpress International",
+          "url": "https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html"
         }
       ]
     }
