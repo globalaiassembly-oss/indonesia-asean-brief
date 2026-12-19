@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "items": [
     {
       "tag": "Indonesia",
-      "headline": "Bank Indonesia raises BI-Rate to 6.25%",
-      "text": "The Board of Governors raised the BI-Rate by 25 basis points to 6.25 percent at its 15-16 December meeting, lifting the deposit facility to 5.50 percent and the lending facility to 7.00 percent. The rupiah stood at Rp18,415 per dollar on 15 December. November inflation was 3.01 percent.",
-      "sources": [
-        {
-          "title": "Bank Indonesia",
-          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
-        }
-      ]
-    },
-    {
-      "tag": "Indonesia",
-      "headline": "Jakarta and Washington amend reciprocal trade pact",
-      "text": "Coordinating Minister Airlangga Hartarto signed an amendment to the Agreement on Reciprocal Trade with the United States on 15 December at the G20 summit in Miami. Jakarta sought a cap on further tariffs after the US Trade Representative proposed duties of up to 18 percent on 25 November. Reciprocal tariffs stand at 19 percent.",
-      "sources": [
-        {
-          "title": "Antara News",
-          "url": "https://en.antaranews.com/news/450251/indonesia-secures-us-market-access-through-trade-agreement-amendment"
-        }
-      ]
-    },
-    {
-      "tag": "Indonesia",
-      "headline": "European Parliament consents to the EU trade deal",
-      "text": "Members voted 471 to 91, with 80 abstentions, on 16 December to approve the comprehensive economic partnership agreement signed on 21 November. A separate investment protection agreement passed 528 to 75. The deal removes duties on more than 98 percent of tariff lines. The Council can now conclude both.",
-      "sources": [
-        {
-          "title": "European Parliament",
-          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china"
-        }
-      ]
-    },
-    {
-      "tag": "ASEAN",
-      "headline": "Vietnam and the US close reciprocal trade talks",
-      "text": "To Lam and Donald Trump signed a joint statement in Miami on 14 December concluding negotiations. Trade Representative Jamieson Greer said Vietnamese tariffs on US industrial goods will fall to zero. Lam cited nearly 140 billion dollars of commercial contracts, including close to 100 billion for Boeing aircraft.",
-      "sources": [
-        {
-          "title": "Office of the US Trade Representative",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit"
-        },
-        {
-          "title": "DTiNews",
-          "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-us-sign-joint-statement-concluding-reciprocal-trade-talks-20261215072203786.htm"
-        }
-      ]
-    },
-    {
-      "tag": "ASEAN",
-      "headline": "Micron books $9bn of Singapore top-up tax",
-      "text": "Micron's annual report for the year ended 3 September records 9.03 billion dollars of qualified domestic minimum top-up taxes under Singapore's implementation of the OECD Pillar Two rules. Singapore tax incentives cut the provision by 11.22 billion dollars, which the top-up charge largely offset.",
+      "headline": "Danantara clears Australia hurdle for $2.5bn JBS deal",
+      "text": "Australia's Foreign Investment Review Board approved the partnership between JBS and Danantara Investment Management, the investment arm of Indonesia's sovereign fund, JBS told the SEC on 17 December. Danantara will pay 800 million dollars at completion and commit 1.7 billion more over three years for 25 percent of a joint venture.",
       "sources": [
         {
           "title": "US Securities and Exchange Commission",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/jbsay-20261217.htm"
+        }
+      ]
+    },
+    {
+      "tag": "Indonesia",
+      "headline": "Jakarta targets January 1 start for EU tariff cuts",
+      "text": "Susiwijono Moegiarso of the Coordinating Ministry for Economic Affairs said on 16 December that the government is finalising a presidential regulation so the Indonesia-EU agreement takes effect on 1 January 2027. Indonesia's GSP status with the bloc expires at the end of December. EU duties on footwear average about 17 percent.",
+      "sources": [
+        {
+          "title": "Antara News",
+          "url": "https://en.antaranews.com/news/450365/indonesia-targets-january-1-rollout-for-zero-percent-ieu-cepa-tariffs"
+        }
+      ]
+    },
+    {
+      "tag": "Indonesia",
+      "headline": "Government presses Inpex for Masela decision by January",
+      "text": "Energy Minister Bahlil Lahadalia, meeting Japan's trade minister Ryosei Akazawa in Tokyo on 17 December, urged Inpex to take a final investment decision on the Abadi field by January 2027. The 20.9 billion dollar project plans 9.5 million tonnes of LNG a year and 150 million standard cubic feet of pipeline gas daily.",
+      "sources": [
+        {
+          "title": "CNBC Indonesia",
+          "url": "https://www.cnbcindonesia.com/news/20261217140717-4-795122/proyek-gas-masela-dikebut-bahlil-dorong-finalisasi-investasi-januari"
         },
         {
-          "title": "VnExpress International",
-          "url": "https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html"
+          "title": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261217142842-85-1440046/fid-masela-ditargetkan-januari-2027-pemerintah-siap-fasilitasi-inpex"
+        }
+      ]
+    },
+    {
+      "tag": "ASEAN",
+      "headline": "Philippine central bank lifts key rate to 5.75%",
+      "text": "The Bangko Sentral ng Pilipinas raised its policy rate by 25 basis points to 5.75 percent on 17 December, its fifth consecutive increase and 150 basis points of tightening since April. The overnight deposit rate is 5.25 percent and the lending rate 6.25 percent. Core inflation was 5.4 percent in November.",
+      "sources": [
+        {
+          "title": "The Philippine Star",
+          "url": "https://www.philstar.com/business/2026/12/17/2577470/bangko-sentral-ends-year-25-point-rate-hike-575"
+        },
+        {
+          "title": "Central Banking",
+          "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978243/philippines-hikes-rates-as-expected"
+        }
+      ]
+    },
+    {
+      "tag": "ASEAN",
+      "headline": "Vietnam-Malaysia trade passes 2030 target four years early",
+      "text": "Trade between the two countries rose 51.8 percent year on year to 22.49 billion dollars in the first eleven months of 2026, passing the 20 billion dollar target set for 2030. Vietnamese exports reached 7.57 billion dollars and imports 14.92 billion. Malaysia is now Vietnam's second-largest ASEAN trading partner, behind Thailand.",
+      "sources": [
+        {
+          "title": "VietnamPlus",
+          "url": "https://en.vietnamplus.vn/vietnam-malaysia-trade-surges-518-in-11-months-of-2026-post357378.vnp"
         }
       ]
     }
